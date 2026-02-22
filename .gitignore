@@ -1,0 +1,94 @@
+# -----------------------------
+# Python / runtime artifacts
+# -----------------------------
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Build/package artifacts
+build/
+dist/
+.eggs/
+*.egg-info/
+pip-wheel-metadata/
+
+# Test/lint/type caches
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.hypothesis/
+.tox/
+.nox/
+.coverage
+.coverage.*
+htmlcov/
+
+# -----------------------------
+# IDE / editor files
+# -----------------------------
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# -----------------------------
+# OS junk
+# -----------------------------
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# -----------------------------
+# Local environment files
+# -----------------------------
+.env
+.env.*
+!.env.example
+
+# -----------------------------
+# Logs / temporary files
+# -----------------------------
+*.log
+*.tmp
+*.temp
+
+# -----------------------------
+# Generated outputs (store runs)
+# -----------------------------
+# Sony
+tiendas/sony/Sony Completo.xlsx
+tiendas/sony/sony_productos_latest.csv
+tiendas/sony/sony_items_stock_latest.csv
+tiendas/sony/sony_stock_tienda_latest.csv
+tiendas/sony/sony_tiendas_catalogo_latest.csv
+
+# Specialized
+tiendas/specialized/Specialized Completo.xlsx
+tiendas/specialized/specialized_productos_latest.csv
+tiendas/specialized/specialized_variantes_latest.csv
+tiendas/specialized/specialized_stock_tienda_latest.csv
+
+# Decathlon
+tiendas/decathlon/decathlon_catalogo_completo_latest.xlsx
+tiendas/decathlon/decathlon_productos_latest.csv
+tiendas/decathlon/decathlon_variantes_stock_latest.csv
+tiendas/decathlon/decathlon_stock_tienda_latest.csv
+
+# Casa Ideas
+tiendas/casa_ideas/casaideas_catalogo_completo_latest.xlsx
+tiendas/casa_ideas/casaideas_productos_detalle_latest.csv
+tiendas/casa_ideas/casaideas_live_links_*/
+tiendas/casa_ideas/stock_api_*/
+
+# Casa Ideas intermediate folders if executed from repo root
+casaideas_live_links_*/
+stock_api_*/
+
+# Other files
+EXPLICACION_COMPLETA_PROYECTO.txt
